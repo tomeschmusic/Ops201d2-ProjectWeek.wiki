@@ -9,3 +9,7 @@ One or two good open source options were ruled out for having heavy-setup and ma
 Viable options:
 https://www.hubspot.com - so far this is the only one I have been able to actually experience
 
+2/16/2021 Customer Update
+1. Excited for Hubspot - Email integration?
+2. Data sync test with client provided file
+
